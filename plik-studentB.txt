@@ -1,1 +1,2 @@
 Student B
+Zmiana studenta B
